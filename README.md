@@ -37,6 +37,11 @@ focus     :: web dev & networking
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,bootstrap,react,nextjs,figma&theme=dark" />
 </p>
 
+### mobile development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
+</p>
+
 ### backend & database
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,python,mysql,postgres,supabase&theme=dark" />
