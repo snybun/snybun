@@ -7,7 +7,7 @@
 <h1 align="center">hey, i'm mark cerna</h1>
 
 <p align="center">
-full-stack developer • ui/ux designer • student
+full-stack developer • ui/ux designer • student @ phinma upang
 </p>
 
 ---
